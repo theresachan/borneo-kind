@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Borneo Kind: Save Our Forest</title>
-<meta name="claude:search" content="Campaign website for Borneo Kind and its Save Our Forest replanting in East Kalimantan. A full-screen, realistic 3D forest burns and grows back as you scroll, followed by planting photos, a globe, a tree height chart and captions to copy and share in ten languages. Dark peat, cream and yellow. English and Indonesian.">
+<meta name="claude:search" content="Campaign website for Borneo Kind and its Save Our Forest replanting in East Kalimantan. A full-screen, realistic 3D forest burns and grows back as you scroll, followed by planting photos, a globe, a tree height chart, a growth timeline and captions to copy and share in ten languages. Dark peat, cream and yellow. English and Indonesian.">
 <meta name="description" content="1,000 seedlings planted on burnt forest in Borneo. See what it takes to bring a rainforest back, and help from anywhere in the world.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -134,6 +134,13 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus
 .grove>i{position:absolute;left:0;right:0;border-top:1px solid rgb(30 24 20/.22);font-style:normal;font-size:.9rem;line-height:1;padding-top:4px}
 .grove canvas:last-child{translate:min(0px,calc((100vw - 640px)*.04))}.grove canvas{justify-self:center;max-width:none;position:relative}.lab{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.25fr) minmax(0,1.25fr);text-align:center;padding:14px 0;line-height:1.25}.lab div{padding:0 3px}.lab b{display:block;white-space:nowrap;font:400 clamp(1.2rem,3vw,2.6rem)/1.1 Anton,Impact,sans-serif}.lab small{font-size:.9rem;display:block}
 .also{background:var(--peat);color:var(--cream)}.also .wrap{padding-block:clamp(48px,6vw,80px)}.also p{font-size:clamp(1.3rem,2.5vw,2rem);line-height:1.4;max-width:34em;text-wrap:pretty}.also .note{font-size:.95rem;margin-top:20px;max-width:52em}
+.time{padding-top:clamp(56px,7vw,96px)!important;padding-bottom:clamp(56px,7vw,96px)!important}.time>p{margin-top:20px;max-width:36em;font-size:1.15rem}
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:0 18px}
+.steps li{display:grid;grid-template-rows:clamp(190px,21vw,290px) auto 1fr}.steps .pic{display:flex;align-items:flex-end;justify-content:center;border-bottom:5px solid var(--peat)}
+.steps i{display:block;aspect-ratio:2/3;height:var(--h);background:url(trees.webp) var(--x) var(--y)/400% 200%}.steps i.s{background:url(understory.webp) var(--x) 81.8%/400% 344.5%}
+.steps h3{font:400 clamp(1.5rem,2.5vw,2.2rem)/1.1 Anton,Impact,sans-serif;margin-top:16px}.steps p{margin-top:8px;line-height:1.45;font-size:1.05rem}
+.steps .hot{background:var(--yellow);border-radius:14px;padding:0 18px 20px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:14px}.steps li{grid-template-columns:104px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:18px;padding:14px 0;border-bottom:1px solid rgb(30 24 20/.22)}.steps .pic{grid-row:1/3;height:150px;border:0}.steps h3{margin-top:4px}.steps .hot{padding:16px 16px 18px 0;border:0}.steps .hot .pic{height:auto}}
 @media(max-width:640px){.lab small.sci{display:none}.lab{font-size:.95rem}}
 </style>
 <section id="trees"><div class="wrap">
@@ -142,6 +149,16 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus
  <div class="grove" id="grove"><i style="bottom:80%">80 m</i><i style="bottom:60%">60 m</i><i style="bottom:40%">40 m</i><i style="bottom:20%">20 m</i></div>
  <div class="lab"><div><b>1.7 m</b><span data-id="Kamu">You</span></div><div><b>50 m</b>Gaharu<small class="sci">Aquilaria malaccensis</small></div><div><b>65 m</b>Kapur<small class="sci">Dryobalanops aromatica</small></div><div><b>88 m</b>Bangris<small class="sci">Koompassia excelsa</small></div><div><b>93 m</b>Meranti<small class="sci">Shorea faguetiana</small></div></div>
  </div>
+ <div class="wrap time"><h2 data-id="Dan selama ini waktunya.">And how long it takes.</h2>
+ <p data-id="Bibit yang ditanam tahun 2026 tidak menjadi hutan dalam hitungan bulan. Inilah yang ditunjukkan studi jangka panjang di Borneo.">A seedling planted in 2026 won’t be forest in a few months. This is what long-term studies in Borneo show.</p>
+ <ol class="steps">
+  <li><div class="pic"><i class="s" style="--h:38%;--x:0%"></i></div><h3 data-id="2026">2026</h3><p data-id="Ditanam. Masih kecil dan sendirian di lahan terbuka bekas kebakaran.">Planted. Small, and on its own in open, burnt ground.</p></li>
+  <li class="hot"><div class="pic"><i class="s" style="--h:52%;--x:33.33%"></i></div><h3 data-id="Tahun 1 sampai 3">Years 1 to 3</h3><p data-id="Masa paling rawan. Dalam proyek 25 tahun di Sabah, sekitar 15 dari setiap 100 bibit mati setiap tahun. Di sinilah perawatan paling berarti.">The dangerous years. In a 25-year project in Sabah, about 15 in every 100 seedlings died each year. This is when care matters most.</p></li>
+  <li><div class="pic"><i class="s" style="--h:82%;--x:66.67%"></i></div><h3 data-id="Tahun 5, 2031">Year 5, 2031</h3><p data-id="Tingginya sekitar 3 sampai 6 meter di lahan terbuka. Masa terberat hampir lewat: setelah tahun ke-3, yang mati turun menjadi sekitar 2 dari 100 per tahun.">Around 3 to 6 metres tall in open ground. The worst is nearly over: after year 3, losses drop to about 2 in 100 a year.</p></li>
+  <li><div class="pic"><i style="--h:80%;--x:33.33%;--y:100%"></i></div><h3 data-id="Tahun 25, 2051">Year 25, 2051</h3><p data-id="Sebagian pohon sudah cukup tua untuk menjatuhkan bijinya sendiri. Hutan mulai menanam dirinya sendiri.">Some planted trees are old enough to drop seeds of their own. The forest starts planting itself.</p></li>
+  <li><div class="pic"><i style="--h:100%;--x:0%;--y:0%"></i></div><h3 data-id="150 tahun atau lebih">150 years or more</h3><p data-id="Perkiraan waktu yang dibutuhkan enam jenis pohon asli untuk tumbuh dari anakan kecil sampai ke tajuk hutan alami.">How long six native tree species were estimated to need to grow from small saplings into the canopy of a natural forest.</p></li>
+ </ol>
+ <p class="note" style="color:#57493d" data-id="Angka berasal dari lokasi dan jenis pohon lain di Borneo, jadi bibit di Bukit Soeharto bisa tumbuh lebih cepat atau lebih lambat. Gambar tidak sesuai skala.">Figures come from other sites and species in Borneo, so the seedlings at Bukit Soeharto may grow faster or slower. Pictures are not to scale.</p></div>
  <div class="also"><div class="wrap"><p data-id="Ditanam di samping mereka: balangeran, tengkawang, nyamplung, dan durian.">Planted beside them: balangeran, tengkawang, nyamplung and durian.</p>
  <p class="note" data-id="Tinggi adalah rekor atau batas atas untuk spesies yang disebut. Nama lokal seperti meranti dan kapur mencakup beberapa spesies, jadi bibit yang ditanam bisa berbeda. Siluet pohon adalah ilustrasi.">Heights are records or upper limits for the species named. Local names such as meranti and kapur cover several species, so the planted seedlings may differ. Tree shapes are illustrations.</p></div></div>
 </section>
@@ -171,7 +188,10 @@ footer{background:var(--peat)}footer .wrap{padding-block:clamp(56px,7vw,96px) 40
   <li><a href="https://ikn.go.id/id/posts/pascakebakaran-hutan-di-tahura-bukit-soeharto-otorita-ikn-dan-borneo-kind-tanam-1000-bibit-pohon" target="_blank" rel="noopener">Otorita IKN</a>: <span data-id="penanaman, lokasi, jenis pohon, kutipan">planting, location, species, quote</span></li>
   <li><a href="https://www.mediakompeten.co.id/borneo-kind-tanam-pohon-tahura" target="_blank" rel="noopener">Media Kompeten</a>: <span data-id="jumlah relawan dan luas lahan">volunteer count and area</span></li>
   <li><a href="https://doi.org/10.1371/journal.pone.0101654" target="_blank" rel="noopener">Gaveau et al. 2014</a>: <span data-id="hilangnya hutan">forest loss</span></li>
-  <li><a href="https://en.wikipedia.org/wiki/Koompassia_excelsa" target="_blank" rel="noopener">Bangris</a>, <a href="https://en.wikipedia.org/wiki/Dryobalanops_aromatica" target="_blank" rel="noopener">kapur</a>, <a href="https://en.wikipedia.org/wiki/Shoreae" target="_blank" rel="noopener">meranti</a>, <a href="https://forest-ilm.iium.edu.my/tag/plants/page/11/" target="_blank" rel="noopener">gaharu</a>: <span data-id="tinggi pohon">tree heights</span></li></ul></details></div>
+  <li><a href="https://en.wikipedia.org/wiki/Koompassia_excelsa" target="_blank" rel="noopener">Bangris</a>, <a href="https://en.wikipedia.org/wiki/Dryobalanops_aromatica" target="_blank" rel="noopener">kapur</a>, <a href="https://en.wikipedia.org/wiki/Shoreae" target="_blank" rel="noopener">meranti</a>, <a href="https://forest-ilm.iium.edu.my/tag/plants/page/11/" target="_blank" rel="noopener">gaharu</a>: <span data-id="tinggi pohon">tree heights</span></li>
+  <li><a href="https://pub.epsilon.slu.se/id/document/20433155" target="_blank" rel="noopener">Axelsson et al., Sow-A-Seed project</a>: <span data-id="kematian bibit dan pohon berbiji">seedling losses and trees bearing seed</span></li>
+  <li><a href="https://onlinelibrary.wiley.com/doi/10.1155/2021/8859205" target="_blank" rel="noopener">Perumal et al. 2021</a>: <span data-id="tinggi pada tahun ke-5">height at five years</span></li>
+  <li><a href="https://www.researchgate.net/publication/259359794_The_age_of_tropical_rain-forest_canopy_species_Borneo_ironwood_Eusideroxylon_zwageri_determined_by_14C_dating" target="_blank" rel="noopener">Canopy tree ages, 14C dating</a>: <span data-id="waktu menuju tajuk">time to reach the canopy</span></li></ul></details></div>
 </div></footer>
 
 <div id="veil"></div>
