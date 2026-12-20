@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Borneo Kind: Save Our Forest</title>
-<meta name="claude:search" content="Campaign website for Borneo Kind and its Save Our Forest replanting in East Kalimantan. A full-screen, realistic 3D forest burns and grows back as you scroll, followed by planting photos, a globe, a tree height chart, a growth timeline, a field of 1,000 seedlings showing likely yearly losses, and captions to copy and share in ten languages. Dark peat, cream and yellow. English and Indonesian.">
+<meta name="claude:search" content="Campaign website for Borneo Kind and its Save Our Forest replanting in East Kalimantan. A full-screen, realistic 3D forest burns and grows back as you scroll, followed by planting photos, a globe, a tree height chart, a growth timeline and captions to copy and share in ten languages. Dark peat, cream and yellow. English and Indonesian.">
 <meta name="description" content="1,000 seedlings planted on burnt forest in Borneo. See what it takes to bring a rainforest back, and help from anywhere in the world.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,7 +71,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus
   <div class="cta"><a class="btn" href="https://www.instagram.com/borneokind/" target="_blank" rel="noopener" data-id="Ikuti @borneokind">Follow @borneokind</a><a class="txt" href="#fire" data-id="Gulir untuk melihat apa yang terjadi">Scroll to see what happened</a></div>
  </div>
  <div class="cards">
-  <div class="card glass"><div class="n">1,000</div><p data-id="bibit ditanam di lahan bekas kebakaran. Hari ini hari ke-<span class=day></span> dari tiga tahun yang menentukan hidupnya.">seedlings planted on burnt land. Today is day <span class="day"></span> of the three years that decide if they live.</p></div>
+  <div class="card glass"><div class="n">1,000</div><p data-id="bibit ditanam di lahan bekas kebakaran dalam satu hari, 31 Oktober 2026.">seedlings planted on burnt land in one day, 31 October 2026.</p></div>
   <div class="card glass"><p data-id="“Akan ada volume dua, volume tiga, volume empat.”">“There will be a volume two, volume three, volume four.”</p><div class="who"><svg class="emb" viewBox="0 0 700 720"></svg><div>Wawan Irawan<span data-id="Ketua Borneo Kind">Chair, Borneo Kind</span></div></div></div>
  </div>
 </section>
@@ -162,24 +162,6 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus
  <div class="also"><div class="wrap"><p data-id="Ditanam di samping mereka: balangeran, tengkawang, nyamplung, dan durian.">Planted beside them: balangeran, tengkawang, nyamplung and durian.</p>
  <p class="note" data-id="Tinggi adalah rekor atau batas atas untuk spesies yang disebut. Nama lokal seperti meranti dan kapur mencakup beberapa spesies, jadi bibit yang ditanam bisa berbeda. Siluet pohon adalah ilustrasi.">Heights are records or upper limits for the species named. Local names such as meranti and kapur cover several species, so the planted seedlings may differ. Tree shapes are illustrations.</p></div></div>
 </section>
-
-<style>
-#now{background:var(--peat)}#now .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,5vw,80px);align-items:center}
-#now p{margin-top:20px;font-size:1.15rem;max-width:32em}#field{display:block;width:100%}.count{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}.count b{font:400 clamp(3.6rem,9vw,7rem)/1 Anton,Impact,sans-serif;color:var(--yellow);min-width:1.95em}.count span{font-size:1.2rem;line-height:1.3}
-.yrs{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.yrs button{min-height:46px;padding:0 20px;border-radius:99px;background:rgb(241 230 208/.12);flex:1 1 auto}.yrs button[aria-pressed=true]{background:var(--cream);color:var(--peat);font-weight:500}
-@media(max-width:860px){#now .wrap{grid-template-columns:minmax(0,1fr)}.yrs{display:grid;grid-template-columns:repeat(4,auto)}.yrs button{padding:0 8px}}
-</style>
-<section id="now"><div class="wrap">
- <div><h2 data-id="Tiga tahun ini menentukan berapa yang <b class=y>tetap hidup.</b>">These three years decide how many <b class="y">stay alive.</b></h2>
-  <p data-id="Hari ini hari ke-<span class=day></span> sejak penanaman. Bibit paling banyak mati sekarang, saat masih kecil, lalu jauh berkurang setelah tahun ketiga.">Today is day <span class="day"></span> since planting. Seedlings die fastest now, while they are small. After year three, losses drop sharply.</p>
-  <p data-id="Bantuan yang datang tahun 2030 tidak bisa menghidupkan lagi bibit yang mati sebelum itu.">Help that arrives in 2030 can’t bring back the ones lost before then.</p>
-  <div class="cta"><a class="btn" id="give" href="https://www.instagram.com/borneokind/" target="_blank" rel="noopener" data-id="Kirim pesan untuk membantu">Message Borneo Kind to help</a></div>
-  <p class="note" id="nopay" data-id="Situs ini tidak menerima pembayaran. Dukungan diatur langsung dengan Borneo Kind.">This website takes no payments. Support is arranged directly with Borneo Kind.</p></div>
- <div><div class="count" aria-live="polite"><b id="left">1,000</b><span id="what"></span></div>
-  <canvas id="field" role="img" aria-label="One thousand seedlings. Some go dark each year as they die."></canvas>
-  <div class="yrs" id="yrs"></div>
-  <p class="note" data-id="Perkiraan, bukan hitungan di Bukit Soeharto: memakai kematian sekitar 15% per tahun dari proyek pemulihan hutan di Sabah, <a href='https://pub.epsilon.slu.se/id/document/20433155' target=_blank rel=noopener>Axelsson dkk.</a>">An estimate, not a count from Bukit Soeharto. It uses the roughly 15% yearly loss found in a forest restoration project in Sabah, <a href="https://pub.epsilon.slu.se/id/document/20433155" target="_blank" rel="noopener">Axelsson et al.</a></p></div>
-</div></section>
 
 <style>
 #help{position:relative;background:var(--wood)}#help .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,96px)}
@@ -299,35 +281,6 @@ new ResizeObserver(() => ball()).observe(gc);
 gc.onpointerdown = e => { drag = [e.clientX, e.clientY, lon, lat]; gc.setPointerCapture(e.pointerId); };
 gc.onpointermove = e => { if (drag) { lon = drag[2] - (e.clientX - drag[0]) * .3; lat = Math.max(-60, Math.min(60, drag[3] + (e.clientY - drag[1]) * .3)); if (calm) ball(); } };
 gc.onpointerup = gc.onpointercancel = () => { if (drag) { aim = 116 + 360 * Math.round((lon - 116) / 360); drag = null; } };
-
-// Urgency: 1,000 seedlings and the share likely lost each year (about 15%).
-// When Borneo Kind has an official donation page, put its address here: the button and note change by themselves.
-const DONATE_URL = '';
-const fc = $('#field'), keep = [1000, 850, 720, 610], bud = new Path2D(sprouts[1][2]);
-const order = Array.from({ length: 1000 }, (_, i) => i); { let s = 7; for (let i = 999; i > 0; i--) { s = (s * 16807) % 2147483647; const j = s % (i + 1); [order[i], order[j]] = [order[j], order[i]]; } }
-let yr = 0, alive = 1000, fr = 0, played = false;
-function drawField() {
-  const w = fc.clientWidth, n = w < 520 ? 25 : 40, rows = 1000 / n, cell = w / n, ch = cell * 1.08, dpr = Math.min(2, devicePixelRatio);
-  fc.width = w * dpr; fc.height = rows * ch * dpr; fc.style.height = rows * ch + 'px';
-  const g = fc.getContext('2d'), k = cell * .96 / 374;
-  for (let i = 0; i < 1000; i++) { const p = order[i], ok = i < alive; g.setTransform(dpr * k, 0, 0, dpr * k, dpr * ((p % n) * cell + cell * .12), dpr * (Math.floor(p / n) * ch + ch * .1)); g.fillStyle = ok ? '#FFC52E' : '#493a2f'; g.fill(bud, 'evenodd'); }
-}
-const num = v => v.toLocaleString(id ? 'id-ID' : 'en-US');
-function words() {
-  const day = Math.max(0, Math.floor((Date.now() - new Date(2026, 9, 31)) / 864e5)); $$('.day').forEach(e => e.textContent = num(day));
-  $('#left').textContent = num(Math.round(alive));
-  $('#what').textContent = yr ? (id ? `bibit diperkirakan masih hidup. Sekitar ${num(1000 - keep[yr])} mati.` : `seedlings would still be alive. About ${num(1000 - keep[yr])} would be dead.`) : (id ? 'bibit ditanam' : 'seedlings planted');
-  $$('#yrs button').forEach((b, i) => { b.textContent = i ? (id ? 'Tahun ' : 'Year ') + i : (id ? 'Ditanam' : 'Planted'); b.setAttribute('aria-pressed', i === yr); });
-  if (DONATE_URL) { $('#give').href = DONATE_URL; $('#give').textContent = id ? 'Rawat bibitnya, donasi' : 'Donate to keep them alive'; $('#nopay').hidden = true; }
-}
-function toYear(y) {
-  yr = y; cancelAnimationFrame(fr); const from = alive, t0 = performance.now(), len = calm ? 1 : 900;
-  const go = t => { const p = Math.min(1, Math.max(0, (t - t0) / len)); alive = Math.round(from + (keep[y] - from) * p); drawField(); words(); if (p < 1) fr = requestAnimationFrame(go); }; fr = requestAnimationFrame(go);
-}
-keep.forEach((_, i) => { const b = document.createElement('button'); b.onclick = () => { played = true; toYear(i); }; $('#yrs').append(b); });
-new ResizeObserver(drawField).observe(fc.parentElement); words();
-new IntersectionObserver(e => { if (!e[0].isIntersecting || played) return; played = true; [1, 2, 3].forEach(y => setTimeout(() => { if (yr === y - 1) toYear(y); }, y * 1700 - 600)); }, { threshold: .5 }).observe(fc);
-$('.lang').addEventListener('click', words);
 
 // Scroll position → chapter number, 0 to 4
 const chs = $$('.ch');
