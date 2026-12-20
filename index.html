@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Borneo Kind: Save Our Forest</title>
+<meta name="claude:search" content="Campaign website for Borneo Kind and its Save Our Forest replanting in East Kalimantan. A full-screen, realistic 3D forest burns and grows back as you scroll, followed by planting photos, a globe, a tree height chart and captions to copy and share in ten languages. Dark peat, cream and yellow. English and Indonesian.">
+<meta name="description" content="1,000 seedlings planted on burnt forest in Borneo. See what it takes to bring a rainforest back, and help from anywhere in the world.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+/* Save Our Forest Vol. 2 key visual: Gambut, Krem Serat, Kuning Harapan, Kayu, Abu Tanah */
+:root{color-scheme:dark;--peat:#1E1814;--cream:#F1E6D0;--yellow:#FFC52E;--wood:#3A2D23;--ash:#A89A88;--pad:clamp(20px,4vw,48px)}
+*{box-sizing:border-box;min-width:0}html{overflow-x:clip;scroll-behavior:smooth}
+body{margin:0;background:var(--peat);color:var(--cream);font:400 18px/1.55 Oswald,'Arial Narrow',sans-serif;letter-spacing:.005em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,ul{margin:0}h1,h2{font:400 clamp(2.7rem,7.2vw,6.4rem)/.98 Anton,Impact,sans-serif;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(2.4rem,5.6vw,5rem)}h3{font-weight:500;font-size:1.5rem;line-height:1.2}
+b.y{font-weight:400;color:var(--yellow);display:block}a{color:inherit}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--yellow);color:var(--peat);font-weight:600;text-decoration:none;transition:opacity .2s}.btn:hover{opacity:.88}
+.glass{background:rgb(30 24 20/.38);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}.wrap{max-width:1320px;margin:auto;padding:clamp(72px,10vw,140px) var(--pad)}
+.emb{width:34px;height:34px;fill:currentColor;flex:none}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+#story{position:relative}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#54492f url(plant.jpg) 40% 40%/cover}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.2s}#stage.on canvas{opacity:1}
+#stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:
+ linear-gradient(to right,rgb(30 24 20/.62),rgb(30 24 20/.4) 32%,transparent 62%),linear-gradient(to top,rgb(30 24 20/.94) 0,rgb(30 24 20/.72) 26%,rgb(30 24 20/.2) 52%,transparent 68%),linear-gradient(to bottom,rgb(30 24 20/.42),transparent 20%)}
+.ch{position:relative;z-index:2;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding:120px var(--pad) clamp(32px,5vw,64px)}
+.ch+.ch{margin-top:55vh}.ch:first-of-type{margin-top:-100vh;margin-top:-100svh}
+.ch p{max-width:34em;margin-top:18px;font-size:clamp(1.05rem,1.4vw,1.25rem)}.ch h2{max-width:13em}.ch h1,.ch h2,.ch p{text-shadow:0 0 22px rgb(30 24 20/.75)}.card p{text-shadow:none}
+#top{position:absolute;z-index:10;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px var(--pad)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:1.2rem;white-space:nowrap}
+.pill{display:flex;gap:4px;padding:6px;border-radius:99px}.pill a,.lang{display:flex;align-items:center;min-height:38px;padding:0 16px;border-radius:99px;text-decoration:none;font-size:1rem;transition:background .2s}.pill a:hover,.lang:hover{background:rgb(241 230 208/.14)}
+.right{display:flex;gap:12px}.lang{min-height:50px;min-width:50px;justify-content:center}
+#burger{position:relative;width:48px;height:48px;border-radius:50%;display:none;z-index:50}
+#burger svg{position:absolute;inset:12px;width:24px;height:24px;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none;transition:all .3s}
+#burger .x{transform:rotate(-90deg) scale(0);opacity:0}.open #burger .x{transform:none;opacity:1}.open #burger .m{transform:rotate(90deg) scale(0);opacity:0}
+#veil{position:fixed;inset:0;z-index:40;background:rgb(0 0 0/.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);opacity:0;pointer-events:none;transition:opacity .3s}
+#drawer{position:fixed;right:0;top:0;z-index:40;height:100%;width:18rem;background:rgb(30 24 20/.94);display:flex;flex-direction:column;padding:96px 24px 40px;gap:8px;transform:translateX(100%);visibility:hidden;transition:transform .5s cubic-bezier(.16,1,.3,1),visibility 0s .5s}
+#drawer a:not(.btn){padding:14px 16px;border-radius:12px;font-size:1.25rem;font-weight:500;text-decoration:none;opacity:0;transform:translateX(24px);transition:opacity .4s,transform .4s}
+#drawer .btn{margin-top:auto;opacity:0;transform:translateY(16px);transition:.4s .3s}
+.open #veil{opacity:1;pointer-events:auto}.open #drawer{transform:none;visibility:visible;transition:transform .5s cubic-bezier(.16,1,.3,1)}.open #drawer a{opacity:1!important;transform:none!important}
+#shut{position:absolute;top:20px;right:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;transform:rotate(-90deg) scale(0);transition:transform .3s .15s}.open #shut{transform:none}
+#hero{justify-content:space-between;gap:32px 48px}.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:28px}
+.cta .txt{text-underline-offset:5px;min-height:44px;display:flex;align-items:center}
+.cards{display:flex;gap:18px;flex:none}.card{width:236px;border-radius:18px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.card p{margin:0;font-size:1rem;line-height:1.45}.card .n{font:400 3.2rem/1 Anton,Impact,sans-serif}.who{display:flex;gap:10px;align-items:center;line-height:1.25;font-size:.95rem}.who span{display:block;color:#d8ccb7}
+.note{font-size:.95rem!important;color:#d8ccb7}
+.buds{display:flex;align-items:flex-end;gap:clamp(24px,5vw,56px);margin-top:26px;color:var(--yellow)}.buds div{text-align:center}.buds svg{display:block;margin:0 auto 8px;fill:currentColor}.buds span{color:var(--cream)}
+@media(max-width:1023px){#hero{flex-direction:column;align-items:flex-start;justify-content:flex-end}.cards{width:100%}.card{flex:1;width:auto}}
+@media(max-width:767px){.pill,.right .btn{display:none}#burger{display:block}.card{padding:16px;border-radius:16px}.card .n{font-size:2.3rem}.card p{font-size:.94rem}.cards{gap:10px}.who .emb{display:none}.ch p{margin-top:14px}.cta{margin-top:20px}#hero{gap:24px;padding-bottom:24px}}
+</style>
+<main id="story">
+<div id="stage"><canvas aria-label="A rainforest hillside that burns, is replanted and grows back as you scroll" role="img"></canvas></div>
+
+<section class="ch" id="hero">
+ <div id="top">
+  <a class="logo" href="#hero"><svg class="emb" viewBox="0 0 700 720"></svg>Borneo Kind</a>
+  <div class="right">
+   <nav class="pill glass" aria-label="Main"><a href="#planted" data-id="Yang kami tanam">What we planted</a><a href="#borneo" data-id="Tentang Borneo">Why Borneo</a><a href="#trees" data-id="Pohonnya">The trees</a></nav>
+   <button class="lang glass" aria-label="Ganti ke Bahasa Indonesia">ID</button>
+   <a class="btn" href="#help" data-id="Ikut membantu">Help from anywhere</a>
+   <button id="burger" class="glass" aria-label="Menu" aria-expanded="false"><svg class="m" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+ </div>
+ <div>
+  <h1 data-id="Hutan ini terbakar. <b class=y>Kita tanam lagi.</b>">This forest burned. <b class="y">We plant again.</b></h1>
+  <p data-id="Borneo Kind adalah komunitas di Kalimantan Timur yang memulihkan hutan hujan setelah kebakaran, satu bibit demi satu bibit.">Borneo Kind is a community in East Kalimantan, Indonesia, bringing a rainforest back after fire, one seedling at a time.</p>
+  <div class="cta"><a class="btn" href="https://www.instagram.com/borneokind/" target="_blank" rel="noopener" data-id="Ikuti @borneokind">Follow @borneokind</a><a class="txt" href="#fire" data-id="Gulir untuk melihat apa yang terjadi">Scroll to see what happened</a></div>
+ </div>
+ <div class="cards">
+  <div class="card glass"><div class="n">1,000</div><p data-id="bibit ditanam di lahan bekas kebakaran dalam satu hari, 31 Oktober 2026.">seedlings planted on burnt land in one day, 31 October 2026.</p></div>
+  <div class="card glass"><p data-id="“Akan ada volume dua, volume tiga, volume empat.”">“There will be a volume two, volume three, volume four.”</p><div class="who"><svg class="emb" viewBox="0 0 700 720"></svg><div>Wawan Irawan<span data-id="Ketua Borneo Kind">Chair, Borneo Kind</span></div></div></div>
+ </div>
+</section>
+
+<section class="ch" id="fire"><div><h2 data-id="Lalu api datang.">Then the fire came.</h2>
+ <p data-id="Api membakar sebagian Taman Hutan Raya Bukit Soeharto, kawasan hutan konservasi di Kalimantan Timur. Dampak yang paling dirasakan warga adalah asapnya.">Fire burned through part of Bukit Soeharto Grand Forest Park, a conservation forest in East Kalimantan. What people here feel most is the smoke.</p>
+ <p class="note" data-id="Adegan ini rekonstruksi 3D, bukan rekaman kejadian sebenarnya.">These scenes are a 3D recreation, not footage of the real fire.</p></div></section>
+
+<section class="ch" id="seedlings"><div><h2 data-id="Di atas abu, <b class=y>1.000 bibit.</b>">Into the ash, <b class="y">1,000 seedlings.</b></h2>
+ <p data-id="Pada 31 Oktober 2026, Borneo Kind dan Otorita Ibu Kota Nusantara menanam di kilometer 47 jalan poros Samarinda–Balikpapan.">On 31 October 2026, Borneo Kind and the Nusantara Capital Authority planted at kilometre 47 of the Samarinda–Balikpapan road.</p>
+ <p class="note" data-id="Bukit ini ilustrasi. Di dalamnya ada tepat 1.000 bibit, satu untuk setiap bibit yang ditanam.">This hillside is an illustration. It holds exactly 1,000 seedlings, one for each that went into the ground.</p></div></section>
+
+<section class="ch" id="care"><div><h2 data-id="Menanam itu satu hari. <b class=y>Merawat itu bertahun-tahun.</b>">Planting takes a day. <b class="y">Caring takes years.</b></h2>
+ <p data-id="Bibitnya masih kecil. Ia butuh tangan yang sama untuk kembali menjaganya.">The seedlings are still small. They need the same hands to come back and look after them.</p>
+ <div class="buds" id="buds"></div></div></section>
+
+<section class="ch" id="future"><div><h2 data-id="Inilah hutan yang kita inginkan kembali.">This is the forest we want back.</h2>
+ <p data-id="Bagian ini belum terjadi. Semuanya bergantung pada siapa yang kembali untuk Vol. 2, dan sesudahnya.">This part hasn’t happened yet. It depends on who comes back for Vol. 2, and after that.</p>
+ <div class="cta"><a class="btn" href="#help" data-id="Ikut membantu">Help from anywhere</a></div></div></section>
+</main>
+
+<style>
+#planted{background:var(--yellow);color:var(--peat)}#planted .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,96px);align-items:center}
+#planted p{margin-top:22px;font-size:1.2rem;max-width:30em}.photos{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start}
+.photos figure{background:#fbf6ea;padding:12px 12px 14px;box-shadow:0 14px 34px rgb(58 45 35/.38)}.photos figcaption{font-size:.98rem;line-height:1.35;padding-top:10px}
+.photos img{width:100%;object-fit:cover}.photos :nth-child(1){grid-column:1/13;rotate:-1.6deg}.photos :nth-child(2){grid-column:1/7;rotate:2deg;margin-top:22px;margin-right:8px}.photos :nth-child(3){grid-column:7/13;rotate:-2.2deg;margin-top:30px;margin-left:8px}
+.photos figure:nth-child(1) img{aspect-ratio:3/2}.photos figure:nth-child(n+2) img{aspect-ratio:2/3}
+#planted dl{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:8px clamp(24px,3.5vw,52px);margin:34px 0 0}#planted dt{grid-row:2;line-height:1.3}#planted dd{margin:0;font:400 clamp(2.3rem,3.8vw,3.6rem)/1 Anton,Impact,sans-serif;white-space:nowrap}
+@media(max-width:860px){#planted .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="planted"><div class="wrap">
+ <div><h2 data-id="31 Oktober 2026, hari kami mulai.">31 October 2026, the day we started.</h2>
+  <p data-id="Borneo Kind berawal sebagai kelompok kreator konten. Ketika hutan terbakar, komunitas ini membuka pintu bagi siapa saja yang mau mengangkat cangkul. Relawan dan mahasiswa datang dari Samarinda untuk menanam.">Borneo Kind began as a group of content creators. When the forest burned, it opened up to anyone willing to pick up a hoe. Volunteers and students came from Samarinda to plant.</p>
+  <dl><dt data-id="bibit">seedlings</dt><dd>1,000</dd><dt data-id="relawan">volunteers</dt><dd>400</dd><dt data-id="hektare, kurang lebih">hectares, roughly</dt><dd>0.9</dd></dl>
+  <p data-id="Vol. 1 untuk menanam. Vol. 2 untuk merawat yang sudah ditanam, dan menanam lagi.">Vol. 1 was about planting. Vol. 2 is about looking after what was planted, and planting more.</p></div>
+ <div class="photos">
+  <figure><img src="plant.jpg" alt="Two volunteers in gloves kneel on blackened ground to set a leafy seedling"><figcaption data-id="Dua orang, satu bibit, di tanah yang masih hitam karena api.">Two people, one seedling, ground still black from the fire.</figcaption></figure>
+  <figure><img src="hands.jpg" alt="A grown-up and a child hold a hoe together beside a new seedling" loading="lazy"><figcaption data-id="Satu cangkul, dua generasi.">One hoe, two generations.</figcaption></figure>
+  <figure><img src="voice.jpg" alt="A speaker with a microphone addresses the group before planting" loading="lazy"><figcaption data-id="Pengarahan di lapangan.">Briefing in the field.</figcaption></figure>
+ </div>
+</div></section>
+
+<style>
+#borneo{background:var(--peat)}#borneo .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:center}
+#borneo p{margin-top:22px;max-width:32em;font-size:1.15rem}#globe{width:100%;aspect-ratio:1;display:block;touch-action:pan-y}
+.bars{margin-top:34px;display:grid;gap:16px;max-width:560px}.bar div{height:34px;background:var(--wood);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--yellow)}.bar span{display:flex;justify-content:space-between;margin-bottom:5px}.bar strong{font-weight:500}
+@media(max-width:860px){#borneo .wrap{grid-template-columns:minmax(0,1fr)}#globe{order:-1;width:min(100%,460px);margin:auto}}
+</style>
+<section id="borneo"><div class="wrap">
+ <div><h2 data-id="Dalam 37 tahun, Borneo kehilangan hampir sepertiga hutannya.">In 37 years, Borneo lost almost a third of its forest.</h2>
+  <p data-id="Borneo adalah satu pulau yang dibagi Indonesia, Malaysia, dan Brunei. Bagian Indonesia bernama Kalimantan, dan di sanalah Borneo Kind bekerja.">Borneo is one island shared by Indonesia, Malaysia and Brunei. The Indonesian part is called Kalimantan, and that is where Borneo Kind works.</p>
+  <div class="bars"><div class="bar"><span><strong data-id="Pulau yang berhutan, 1973">Island under forest, 1973</strong>75.7%</span><div><i style="width:75.7%"></i></div></div><div class="bar"><span><strong data-id="Pulau yang berhutan, 2010">Island under forest, 2010</strong>52.8%</span><div><i style="width:52.8%"></i></div></div></div>
+  <p class="note" data-id="Analisis satelit oleh Gaveau dkk., <a href='https://doi.org/10.1371/journal.pone.0101654' target=_blank rel=noopener>PLoS ONE, 2014</a>.">Satellite analysis by Gaveau et al., <a href="https://doi.org/10.1371/journal.pone.0101654" target="_blank" rel="noopener">PLoS ONE, 2014</a>.</p></div>
+ <canvas id="globe" role="img" aria-label="Globe turning to show Borneo in yellow, in South-East Asia on the equator"></canvas>
+</div></section>
+
+<style>
+#trees{overflow:clip;background:var(--cream);color:var(--peat)}#trees>.wrap{padding-bottom:0}#trees>.wrap>p{margin-top:20px;max-width:36em;font-size:1.15rem}
+.grove{position:relative;height:clamp(390px,56vw,680px);margin-top:48px;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.25fr) minmax(0,1.25fr);align-items:end;border-bottom:5px solid var(--peat)}
+.grove>i{position:absolute;left:0;right:0;border-top:1px solid rgb(30 24 20/.22);font-style:normal;font-size:.9rem;line-height:1;padding-top:4px}
+.grove canvas:last-child{translate:min(0px,calc((100vw - 640px)*.04))}.grove canvas{justify-self:center;max-width:none;position:relative}.lab{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.25fr) minmax(0,1.25fr);text-align:center;padding:14px 0;line-height:1.25}.lab div{padding:0 3px}.lab b{display:block;white-space:nowrap;font:400 clamp(1.2rem,3vw,2.6rem)/1.1 Anton,Impact,sans-serif}.lab small{font-size:.9rem;display:block}
+.also{background:var(--peat);color:var(--cream)}.also .wrap{padding-block:clamp(48px,6vw,80px)}.also p{font-size:clamp(1.3rem,2.5vw,2rem);line-height:1.4;max-width:34em;text-wrap:pretty}.also .note{font-size:.95rem;margin-top:20px;max-width:52em}
+@media(max-width:640px){.lab small.sci{display:none}.lab{font-size:.95rem}}
+</style>
+<section id="trees"><div class="wrap">
+ <h2 data-id="Setinggi ini bibit itu bisa tumbuh.">How tall a seedling can grow.</h2>
+ <p data-id="Di antara yang ditanam ada bangris, salah satu pohon tropis tertinggi di dunia. Lebah madu hutan menggantung sarangnya di dahan-dahannya.">Among those planted is bangris, one of the tallest tropical trees on Earth. Giant honey bees hang their combs from its branches.</p>
+ <div class="grove" id="grove"><i style="bottom:80%">80 m</i><i style="bottom:60%">60 m</i><i style="bottom:40%">40 m</i><i style="bottom:20%">20 m</i></div>
+ <div class="lab"><div><b>1.7 m</b><span data-id="Kamu">You</span></div><div><b>50 m</b>Gaharu<small class="sci">Aquilaria malaccensis</small></div><div><b>65 m</b>Kapur<small class="sci">Dryobalanops aromatica</small></div><div><b>88 m</b>Bangris<small class="sci">Koompassia excelsa</small></div><div><b>93 m</b>Meranti<small class="sci">Shorea faguetiana</small></div></div>
+ </div>
+ <div class="also"><div class="wrap"><p data-id="Ditanam di samping mereka: balangeran, tengkawang, nyamplung, dan durian.">Planted beside them: balangeran, tengkawang, nyamplung and durian.</p>
+ <p class="note" data-id="Tinggi adalah rekor atau batas atas untuk spesies yang disebut. Nama lokal seperti meranti dan kapur mencakup beberapa spesies, jadi bibit yang ditanam bisa berbeda. Siluet pohon adalah ilustrasi.">Heights are records or upper limits for the species named. Local names such as meranti and kapur cover several species, so the planted seedlings may differ. Tree shapes are illustrations.</p></div></div>
+</section>
+
+<style>
+#help{position:relative;background:var(--wood)}#help .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,96px)}
+.ways{display:grid;gap:34px}.ways>div{border-top:2px solid rgb(241 230 208/.28);padding-top:22px}.ways p{margin:8px 0 18px;max-width:36em}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.langs button{min-height:44px;padding:0 16px;border-radius:99px;background:rgb(241 230 208/.1)}.langs button[aria-pressed=true]{background:var(--cream);color:var(--peat);font-weight:500}
+#cap{background:var(--peat);border-radius:14px;padding:22px;font-size:1.15rem;min-height:9.5em;white-space:pre-line;margin-bottom:14px;font-family:Oswald,'Noto Sans','Hiragino Sans','PingFang SC','Apple SD Gothic Neo',sans-serif}
+footer{background:var(--peat)}footer .wrap{padding-block:clamp(56px,7vw,96px) 40px}.sof{font:400 min(33vw,29rem)/.86 Anton,Impact,sans-serif;text-transform:uppercase;white-space:nowrap}.sof small{display:block;font-size:.502em;line-height:1.02;color:var(--cream)}.sof em{font:italic 600 .62em/1 'Playfair Display',Georgia,serif;text-transform:none}.sof{color:var(--yellow)}
+.foot{display:flex;flex-wrap:wrap;gap:28px 64px;justify-content:space-between;margin-top:44px;font-size:1rem}.foot p{max-width:30em}.foot details{max-width:38em;flex:1 1 320px}.foot summary{min-height:44px;cursor:pointer;display:list-item}.foot li{margin:6px 0}.foot ul{padding-left:18px}
+@media(max-width:860px){#help .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="help"><div class="wrap top">
+ <div><h2 data-id="Kamu bisa membantu dari mana saja.">You can help from anywhere.</h2></div>
+ <div class="ways">
+  <div><h3 data-id="Ikuti perkembangan bibitnya">Follow the seedlings</h3><p data-id="Kabar dari lapangan, tanggal Vol. 2, dan cara terlibat semuanya diumumkan di Instagram.">News from the field, the date for Vol. 2 and ways to get involved are all announced on Instagram.</p><a class="btn" href="https://www.instagram.com/borneokind/" target="_blank" rel="noopener" data-id="Ikuti @borneokind">Follow @borneokind</a></div>
+  <div><h3 data-id="Ceritakan dalam bahasamu">Tell people in your language</h3><p data-id="Pilih bahasa, salin teksnya, lalu unggah.">Pick a language, copy the caption and post it.</p><div class="langs" id="langs"></div><div id="cap" aria-live="polite"></div><button class="btn" id="copy">Copy caption</button></div>
+  <div><h3 data-id="Datang dan menanam bersama">Come and plant with us</h3><p data-id="Sedang di Kalimantan, atau akan berkunjung? Pendaftaran relawan Vol. 2 ada di tautan bio @borneokind. Sekolah, media, dan organisasi bisa mengirim pesan ke akun yang sama.">In Kalimantan, or planning a visit? Volunteer sign-up for Vol. 2 goes through the link in the @borneokind bio. Schools, media and organisations can message the same account.</p></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div class="sof" role="img" aria-label="Save Our Forest Vol. 2"><small>Save our <em>Vol. 2</em></small>Forest</div>
+ <div class="foot"><div><a class="logo" href="#hero"><svg class="emb" viewBox="0 0 700 720"></svg>Borneo Kind</a><p style="margin-top:14px" data-id="Kebaikan dari Kalimantan, untuk Kalimantan dan oleh Kalimantan.">Kindness from Kalimantan, for Kalimantan and by Kalimantan.</p><p style="margin-top:14px" data-id="Foto oleh Octogalery. Dibuat untuk mendukung <a href='https://www.instagram.com/borneokind/' target=_blank rel=noopener>@borneokind</a>.">Photos by Octogalery. Made in support of <a href="https://www.instagram.com/borneokind/" target="_blank" rel="noopener">@borneokind</a>.</p></div>
+ <details><summary data-id="Sumber">Sources</summary><ul>
+  <li><a href="https://ikn.go.id/id/posts/pascakebakaran-hutan-di-tahura-bukit-soeharto-otorita-ikn-dan-borneo-kind-tanam-1000-bibit-pohon" target="_blank" rel="noopener">Otorita IKN</a>: <span data-id="penanaman, lokasi, jenis pohon, kutipan">planting, location, species, quote</span></li>
+  <li><a href="https://www.mediakompeten.co.id/borneo-kind-tanam-pohon-tahura" target="_blank" rel="noopener">Media Kompeten</a>: <span data-id="jumlah relawan dan luas lahan">volunteer count and area</span></li>
+  <li><a href="https://doi.org/10.1371/journal.pone.0101654" target="_blank" rel="noopener">Gaveau et al. 2014</a>: <span data-id="hilangnya hutan">forest loss</span></li>
+  <li><a href="https://en.wikipedia.org/wiki/Koompassia_excelsa" target="_blank" rel="noopener">Bangris</a>, <a href="https://en.wikipedia.org/wiki/Dryobalanops_aromatica" target="_blank" rel="noopener">kapur</a>, <a href="https://en.wikipedia.org/wiki/Shoreae" target="_blank" rel="noopener">meranti</a>, <a href="https://forest-ilm.iium.edu.my/tag/plants/page/11/" target="_blank" rel="noopener">gaharu</a>: <span data-id="tinggi pohon">tree heights</span></li></ul></details></div>
+</div></footer>
+
+<div id="veil"></div>
+<aside id="drawer" aria-label="Menu"><button id="shut" class="glass" aria-label="Close menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button><a href="#planted" data-id="Yang kami tanam">What we planted</a><a href="#borneo" data-id="Tentang Borneo">Why Borneo</a><a href="#trees" data-id="Pohonnya">The trees</a><a href="#help" data-id="Cara membantu">How to help</a><a class="btn" href="https://www.instagram.com/borneokind/" target="_blank" rel="noopener" data-id="Ikuti @borneokind">Follow @borneokind</a></aside>
+
+<script type="module">
+import { emblem, sprouts, globe } from './shapes.js';
+import { startForest } from './forest.js';
+const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)];
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+$$('.emb').forEach(s => s.innerHTML = `<path fill-rule="evenodd" d="${emblem}"/>`);
+const steps = [['Plant', 'Menanam'], ['Care', 'Merawat'], ['Grow', 'Tumbuh']];
+$('#buds').innerHTML = sprouts.map(([w, h, d], i) => `<div><svg width="${w * .2}" height="${h * .2}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path fill-rule="evenodd" d="${d}"/></svg><span data-id="${steps[i][1]}">${steps[i][0]}</span></div>`).join('');
+
+// Menu
+const menu = on => { document.body.classList.toggle('open', on); document.body.style.overflow = on ? 'hidden' : ''; $('#burger').setAttribute('aria-expanded', on); };
+$('#burger').onclick = () => menu(!document.body.classList.contains('open'));
+$('#veil').onclick = $('#shut').onclick = () => menu(false); $$('#drawer a').forEach((a, i) => { if (!a.classList.contains('btn')) a.style.transitionDelay = (i + 1) * 60 + 'ms'; a.addEventListener('click', () => menu(false)); });
+addEventListener('keydown', e => e.key === 'Escape' && menu(false));
+
+// Captions
+const tail = '\n\n@borneokind #SaveOurForest';
+const caps = {
+  English: 'Fire burned part of a protected rainforest in Borneo. Volunteers planted 1,000 seedlings in the ash. Now they need care to become a forest again. Follow and share.',
+  Indonesia: 'Api membakar sebagian hutan konservasi di Kalimantan. Relawan menanam 1.000 bibit di atas abunya. Sekarang bibit itu perlu dirawat agar menjadi hutan lagi. Ikuti dan bagikan.',
+  Melayu: 'Api membakar sebahagian hutan simpan di Borneo. Sukarelawan menanam 1,000 anak pokok di atas abunya. Kini ia perlu dijaga supaya menjadi hutan semula. Ikuti dan kongsikan.',
+  中文: '大火烧毁了婆罗洲一片受保护的雨林。志愿者在灰烬中种下了1000棵树苗。现在，它们需要照料，才能重新长成森林。欢迎关注并分享。',
+  日本語: 'ボルネオの保護林の一部が火災で焼けました。ボランティアが灰の中に1,000本の苗木を植えました。森に戻るには、これからの手入れが必要です。フォローとシェアをお願いします。',
+  한국어: '보르네오의 보호림 일부가 불에 탔습니다. 자원봉사자들이 잿더미 위에 묘목 1,000그루를 심었습니다. 다시 숲이 되려면 보살핌이 필요합니다. 팔로우하고 공유해 주세요.',
+  Español: 'El fuego quemó parte de una selva protegida en Borneo. Voluntarios plantaron 1.000 plántulas entre las cenizas. Ahora necesitan cuidados para volver a ser bosque. Sigue y comparte.',
+  Français: 'Le feu a brûlé une partie d’une forêt protégée à Bornéo. Des bénévoles ont planté 1 000 jeunes arbres dans les cendres. Il faut maintenant en prendre soin pour que la forêt revienne. Suivez et partagez.',
+  Deutsch: 'Feuer hat einen Teil eines geschützten Regenwaldes auf Borneo verbrannt. Freiwillige pflanzten 1.000 Setzlinge in die Asche. Jetzt brauchen sie Pflege, um wieder Wald zu werden. Folgen und teilen.',
+  العربية: 'التهمت النيران جزءًا من غابة مطيرة محمية في بورنيو. زرع المتطوعون 1000 شتلة وسط الرماد، وهي تحتاج الآن إلى رعاية لتعود غابة من جديد. تابعوا وشاركوا.',
+};
+let pick = 'English', id = false, timer;
+const say = () => $('#copy').textContent = id ? 'Salin teks' : 'Copy caption';
+const show = k => { pick = k; const c = $('#cap'); c.textContent = caps[k] + tail; c.dir = k === 'العربية' ? 'rtl' : 'ltr'; $$('#langs button').forEach(b => b.setAttribute('aria-pressed', b.textContent === k)); say(); };
+for (const k in caps) { const b = document.createElement('button'); b.textContent = k; b.onclick = () => show(k); $('#langs').append(b); }
+show(pick);
+$('#copy').onclick = async () => {
+  try { await navigator.clipboard.writeText(caps[pick] + tail); $('#copy').textContent = id ? 'Tersalin' : 'Copied'; }
+  catch { const r = document.createRange(); r.selectNodeContents($('#cap')); getSelection().removeAllRanges(); getSelection().addRange(r); $('#copy').textContent = id ? 'Teks dipilih, tekan Salin' : 'Caption selected, now press Copy'; }
+  clearTimeout(timer); timer = setTimeout(say, 2600);
+};
+
+// English / Indonesian
+const tr = $$('[data-id]').map(e => [e, e.innerHTML, e.dataset.id]);
+$('.lang').onclick = () => {
+  id = !id; document.documentElement.lang = id ? 'id' : 'en'; tr.forEach(([e, a, b]) => e.innerHTML = id ? b : a);
+  $$('.card .n,#planted dd').forEach(e => { e.dataset.en ??= e.textContent; e.textContent = id ? e.dataset.en.replace(/[.,]/, m => m === ',' ? '.' : ',') : e.dataset.en; });
+  $('.lang').textContent = id ? 'EN' : 'ID'; $('.lang').setAttribute('aria-label', id ? 'Switch to English' : 'Ganti ke Bahasa Indonesia'); show(id ? 'Indonesia' : 'English');
+};
+
+// Tree heights, drawn to scale
+const grove = $('#grove'), sheet = new Image;
+const M = 100, rows = [[-1, 1.7], [5, 50], [1, 65], [0, 88], [3, 93]], cvs = rows.map(() => grove.appendChild(document.createElement('canvas')));
+function plot() {
+  const H = grove.clientHeight, dpr = Math.min(2, devicePixelRatio);
+  rows.forEach(([k, m], i) => {
+    const c = cvs[i], h = k < 0 ? Math.max(9, H * m / M) : H * m / M, w = k < 0 ? h * .5 : h * 2 / 3;
+    c.width = w * dpr; c.height = h * dpr; c.style.width = w + 'px'; c.style.height = h + 'px'; const g = c.getContext('2d');
+    if (k < 0) { const s = c.height; g.fillStyle = '#1E1814'; g.beginPath(); g.arc(c.width / 2, s * .13, s * .13, 0, 7); g.fill(); g.fillRect(c.width / 2 - s * .13, s * .28, s * .26, s * .72); return; }
+    g.imageSmoothingQuality = 'high'; if (sheet.complete) g.drawImage(sheet, k % 4 * 768, Math.floor(k / 4) * 1152, 768, 1152, 0, 0, c.width, c.height);
+  });
+}
+new ResizeObserver(plot).observe(grove); sheet.onload = plot; sheet.src = 'trees.webp';
+
+// Globe: turns to Borneo when it comes into view, and can be dragged
+const gc = $('#globe'), R = Math.PI / 180;
+let lon = calm ? 116 : -40, lat = 4, aim = 116, seen = false, run = 0, drag = null;
+function ball(time = 0) {
+  const s = gc.clientWidth, dpr = Math.min(2, devicePixelRatio); if (gc.width !== Math.round(s * dpr)) gc.width = gc.height = Math.round(s * dpr);
+  const g = gc.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, s, s);
+  const c = s / 2, r = s * .47, sa = Math.sin(lat * R), ca = Math.cos(lat * R);
+  const sh = g.createRadialGradient(c - r * .35, c - r * .4, r * .1, c, c, r); sh.addColorStop(0, '#4a3a2d'); sh.addColorStop(1, '#261d17'); g.fillStyle = sh; g.beginPath(); g.arc(c, c, r, 0, 7); g.fill();
+  const pr = (lo, la) => { const a = (lo - lon) * R, b = la * R, z = sa * Math.sin(b) + ca * Math.cos(b) * Math.cos(a); return [c + r * Math.cos(b) * Math.sin(a), c - r * (ca * Math.sin(b) - sa * Math.cos(b) * Math.cos(a)), z]; };
+  const dots = (a, col, q) => { g.fillStyle = col; for (let i = 0; i < a.length; i += 2) { const [x, y, z] = pr(a[i] / 10, a[i + 1] / 10); if (z > .02) { g.globalAlpha = .25 + z * .75; const d = q * (.45 + z * .55); g.beginPath(); g.arc(x, y, d, 0, 7); g.fill(); } } g.globalAlpha = 1; };
+  dots(globe.o, '#A89A88', s / 210); dots(globe.b, '#FFC52E', s / 190);
+  const [x, y, z] = pr(117, -.9);
+  if (z > .3) { const p = calm ? .5 : time / 1800 % 1; g.strokeStyle = '#FFC52E'; g.lineWidth = 2; g.globalAlpha = 1 - p; g.beginPath(); g.arc(x, y, 6 + p * s * .07, 0, 7); g.stroke(); g.globalAlpha = 1; g.fillStyle = '#fff'; g.beginPath(); g.arc(x, y, 4.5, 0, 7); g.fill();
+    g.font = `500 ${Math.max(16, s * .034)}px Oswald,sans-serif`; g.fillStyle = '#F1E6D0'; g.strokeStyle = '#1E1814'; g.lineWidth = 6; g.lineJoin = 'round'; g.strokeText('Bukit Soeharto', x + 16, y + s * .07); g.fillText('Bukit Soeharto', x + 16, y + s * .07); }
+}
+const spin = n => { run = 0; if (!drag) { lon += (aim - lon) * .035; lat += (4 - lat) * .05; } ball(n); if (seen) run = requestAnimationFrame(spin); };
+new IntersectionObserver(e => { seen = e[0].isIntersecting && !calm; if (seen && !run) run = requestAnimationFrame(spin); }, { threshold: .15 }).observe(gc);
+new ResizeObserver(() => ball()).observe(gc);
+gc.onpointerdown = e => { drag = [e.clientX, e.clientY, lon, lat]; gc.setPointerCapture(e.pointerId); };
+gc.onpointermove = e => { if (drag) { lon = drag[2] - (e.clientX - drag[0]) * .3; lat = Math.max(-60, Math.min(60, drag[3] + (e.clientY - drag[1]) * .3)); if (calm) ball(); } };
+gc.onpointerup = gc.onpointercancel = () => { if (drag) { aim = 116 + 360 * Math.round((lon - 116) / 360); drag = null; } };
+
+// Scroll position → chapter number, 0 to 4
+const chs = $$('.ch');
+const story = () => {
+  const y = scrollY, p = chs.map(c => c.offsetTop + c.offsetHeight - innerHeight);
+  if (y <= p[0]) return 0; for (let i = 1; i < p.length; i++) if (y < p[i]) return i - 1 + (y - p[i - 1]) / (p[i] - p[i - 1]); return p.length - 1;
+};
+startForest($('#stage canvas'), story).then(f => { $('#stage').classList.add('on'); self.forest = f; }).catch(e => console.warn('3D forest unavailable, showing the photo instead.', e));
+</script>
+</body></html>
