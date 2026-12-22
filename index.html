@@ -24,6 +24,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus
 <style>
 #story{position:relative}
 #stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#54492f url(plant.jpg) 40% 40%/cover}
+#realbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.real{font-size:.95rem!important;color:#d8ccb7;margin-top:16px!important}
 #stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.2s}#stage.on canvas{opacity:1}
 #stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:
  linear-gradient(to right,rgb(30 24 20/.62),rgb(30 24 20/.4) 32%,transparent 62%),linear-gradient(to top,rgb(30 24 20/.94) 0,rgb(30 24 20/.72) 26%,rgb(30 24 20/.2) 52%,transparent 68%),linear-gradient(to bottom,rgb(30 24 20/.42),transparent 20%)}
@@ -53,7 +54,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus
 @media(max-width:767px){.pill,.right .btn{display:none}#burger{display:block}.card{padding:16px;border-radius:16px}.card .n{font-size:2.3rem}.card p{font-size:.94rem}.cards{gap:10px}.who .emb{display:none}.ch p{margin-top:14px}.cta{margin-top:20px}#hero{gap:24px;padding-bottom:24px}}
 </style>
 <main id="story">
-<div id="stage"><canvas aria-label="A rainforest hillside that burns, is replanted and grows back as you scroll" role="img"></canvas></div>
+<div id="stage"><canvas aria-label="A rainforest hillside that burns, is replanted and grows back as you scroll" role="img"></canvas><video id="realbg" src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline aria-label="Real drone footage: volunteers gathered on the burnt hillside at Bukit Soeharto, 31 October 2026"></video></div>
 
 <section class="ch" id="hero">
  <div id="top">
@@ -69,6 +70,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus
   <h1 data-id="Hutan ini terbakar. <b class=y>Kita tanam lagi.</b>">This forest burned. <b class="y">We plant again.</b></h1>
   <p data-id="Borneo Kind adalah komunitas di Kalimantan Timur yang memulihkan hutan hujan setelah kebakaran, satu bibit demi satu bibit. Penanaman berikutnya: Minggu, 27 Desember 2026.">Borneo Kind is a community in East Kalimantan, Indonesia, bringing a rainforest back after fire, one seedling at a time. Next planting: Sunday 27 December 2026.</p>
   <div class="cta"><a class="btn" href="https://www.instagram.com/borneokind/" target="_blank" rel="noopener" data-id="Ikuti @borneokind">Follow @borneokind</a><a class="txt" href="#fire" data-id="Gulir untuk melihat apa yang terjadi">Scroll to see what happened</a></div>
+  <p class="real" data-id="Latar belakang: rekaman drone asli bukit yang terbakar, 31 Oktober 2026.">Behind this text: real drone footage of the burnt hillside, 31 October 2026.</p>
  </div>
  <div class="cards">
   <div class="card glass"><div class="n">1,000</div><p data-id="bibit ditanam di lahan bekas kebakaran dalam satu hari, 31 Oktober 2026.">seedlings planted on burnt land in one day, 31 October 2026.</p></div>
@@ -92,6 +94,24 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}:focus
  <p data-id="Bagian ini belum terjadi. Semuanya bergantung pada siapa yang datang ke Vol. 2 hari Minggu, 27 Desember 2026, dan sesudahnya.">This part hasn’t happened yet. It depends on who comes to Vol. 2 on Sunday 27 December 2026, and after that.</p>
  <div class="cta"><a class="btn" href="#help" data-id="Ikut membantu">Help from anywhere</a></div></div></section>
 </main>
+
+<style>
+#real{background:var(--peat)}#real .wrap{padding-bottom:clamp(56px,7vw,96px)}#real h2{max-width:14em}#real p{margin-top:18px;max-width:34em;font-size:1.15rem}
+.reel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);margin-top:clamp(32px,4vw,52px)}
+.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;border-radius:14px;background:var(--wood)}.reel figcaption{font-size:.98rem;line-height:1.35;padding-top:10px;color:#d8ccb7}
+@media(max-width:860px){.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scrollbar-width:none}.reel figure{flex:0 0 62%;scroll-snap-align:center}}
+</style>
+<section id="real"><div class="wrap">
+ <h2 data-id="Bukan animasi. <b class=y>Ini hari yang sebenarnya.</b>">Not an animation. <b class="y">This is the real day.</b></h2>
+ <p data-id="Semua klip ini direkam di Tahura Bukit Soeharto pada 31 Oktober 2026, saat Borneo Kind Vol. 1.">Every clip here was filmed at Bukit Soeharto Grand Forest Park on 31 October 2026, during Borneo Kind Vol. 1.</p>
+ <div class="reel">
+  <figure><video src="clip-walk.mp4" poster="clip-walk.jpg" muted loop playsinline preload="none" aria-label="Volunteers in black Borneo Kind shirts walk along the road toward the planting site"></video><figcaption data-id="Berjalan masuk, pagi 31 Oktober.">Walking in, the morning of 31 October.</figcaption></figure>
+  <figure><video src="clip-dig.mp4" poster="clip-dig.jpg" muted loop playsinline preload="none" aria-label="A volunteer in a bucket hat swings a hoe into ash-covered soil among dry leaves"></video><figcaption data-id="Mencangkul tanah bekas terbakar.">Digging into burnt ground.</figcaption></figure>
+  <figure><video src="clip-hands.mp4" poster="clip-hands.jpg" muted loop playsinline preload="none" aria-label="Close-up of hands pushing soil around a thin new seedling"></video><figcaption data-id="Bibit masuk, tanah ditimbun.">Seedling in, soil pressed back.</figcaption></figure>
+  <figure><video src="clip-plant.mp4" poster="clip-plant.jpg" muted loop playsinline preload="none" aria-label="A volunteer in a pink cap and face mask kneels to plant a seedling"></video><figcaption data-id="Sarung tangan, lutut di tanah.">Gloves on, knees in the dirt.</figcaption></figure>
+  <figure><video src="clip-cheer.mp4" poster="clip-cheer.jpg" muted loop playsinline preload="none" aria-label="Volunteers in green jackets cheer with fists raised in front of the Save Our Forest banner"></video><figcaption data-id="Semua yang datang.">Everyone who came.</figcaption></figure>
+ </div>
+</div></section>
 
 <style>
 #planted{background:var(--yellow);color:var(--peat)}#planted .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,96px);align-items:center}
@@ -197,6 +217,11 @@ footer{background:var(--peat)}footer .wrap{padding-block:clamp(56px,7vw,96px) 40
 <div id="veil"></div>
 <aside id="drawer" aria-label="Menu"><button id="shut" class="glass" aria-label="Close menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button><a href="#planted" data-id="Yang kami tanam">What we planted</a><a href="#borneo" data-id="Tentang Borneo">Why Borneo</a><a href="#trees" data-id="Pohonnya">The trees</a><a href="#help" data-id="Cara membantu">How to help</a><a class="btn" href="https://www.instagram.com/borneokind/" target="_blank" rel="noopener" data-id="Ikuti @borneokind">Follow @borneokind</a></aside>
 
+<script>
+(()=>{const v=document.getElementById('realbg'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm){v.removeAttribute('autoplay');v.pause()}
+let on=true;const f=()=>{const p=scrollY/innerHeight,o=Math.max(0,Math.min(1,1-(p-.35)/.45));v.style.opacity=o;const vis=o>0;if(vis!==on){on=vis;vis&&!rm?v.play().catch(()=>{}):v.pause()}};addEventListener('scroll',f,{passive:true});f();
+const io=new IntersectionObserver(es=>es.forEach(e=>{const c=e.target;if(e.isIntersecting){c.preload='auto';if(!rm)c.play().catch(()=>{})}else c.pause()}),{threshold:.4});document.querySelectorAll('.reel video').forEach(c=>io.observe(c))})();
+</script>
 <script type="module">
 import { emblem, sprouts, globe } from './shapes.js';
 import { startForest } from './forest.js';
